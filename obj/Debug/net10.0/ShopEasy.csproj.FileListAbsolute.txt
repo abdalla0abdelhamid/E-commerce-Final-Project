@@ -1,0 +1,5 @@
+D:\courses\ZagEng Back-end .Net\E-Commerce Project\Final Project\ShopEasy_Project\ShopEasy\obj\Debug\net10.0\ShopEasy.csproj.AssemblyReference.cache
+D:\courses\ZagEng Back-end .Net\E-Commerce Project\Final Project\ShopEasy_Project\ShopEasy\obj\Debug\net10.0\ShopEasy.GeneratedMSBuildEditorConfig.editorconfig
+D:\courses\ZagEng Back-end .Net\E-Commerce Project\Final Project\ShopEasy_Project\ShopEasy\obj\Debug\net10.0\ShopEasy.AssemblyInfoInputs.cache
+D:\courses\ZagEng Back-end .Net\E-Commerce Project\Final Project\ShopEasy_Project\ShopEasy\obj\Debug\net10.0\ShopEasy.AssemblyInfo.cs
+D:\courses\ZagEng Back-end .Net\E-Commerce Project\Final Project\ShopEasy_Project\ShopEasy\obj\Debug\net10.0\ShopEasy.csproj.CoreCompileInputs.cache
